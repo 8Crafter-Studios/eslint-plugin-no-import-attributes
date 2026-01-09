@@ -1,0 +1,80 @@
+{
+    "name": "eslint-plugin-no-import-attributes",
+    "version": "1.0.0",
+    "description": "An ESLint plugin that bans import attributes (`with {}`).",
+    "homepage": "https://github.com/8Crafter-Studios/eslint-plugin-no-import-attributes#readme",
+    "bugs": {
+        "email": "8crafteryt@gmail.com",
+        "url": "https://github.com/8Crafter-Studios/eslint-plugin-no-import-attributes/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/8Crafter-Studios/eslint-plugin-no-import-attributes.git"
+    },
+    "license": "MIT",
+    "author": {
+        "email": "8crafteryt@gmail.com",
+        "name": "8Crafter",
+        "url": "https://www.8crafter.com"
+    },
+    "directories": {
+        "rules": "rules",
+        "lib": "dist"
+    },
+    "type": "commonjs",
+    "main": "./dist/cjs/index.js",
+    "types": "./dist/types/index.d.ts",
+    "module": "./dist/esm/index.js",
+    "exports": {
+        ".": {
+            "types": "./dist/types/index.d.ts",
+            "import": "./dist/esm/index.js",
+            "require": "./dist/cjs/index.js",
+            "default": "./dist/esm/index.js"
+        },
+        "./packge.json": "./package.json",
+        "./esm": {
+            "types": "./dist/types/index.d.ts",
+            "default": "./dist/esm/index.js"
+        },
+        "./cjs": {
+            "types": "./dist/types/index.d.ts",
+            "default": "./dist/cjs/index.js"
+        },
+        "./*": {
+            "types": "./dist/types/*.d.ts",
+            "import": "./dist/esm/*.js",
+            "require": "./dist/cjs/*.js",
+            "default": "./dist/esm/*.js"
+        },
+        "./*.d.ts": "./dist/types/*.d.ts",
+        "./*.js": {
+            "types": "./dist/types/*.d.ts",
+            "import": "./dist/esm/*.js",
+            "require": "./dist/cjs/*.js",
+            "default": "./dist/esm/*.js"
+        },
+        "./*.mjs": {
+            "types": "./dist/types/*.d.ts",
+            "default": "./dist/esm/*.js"
+        },
+        "./*.cjs": {
+            "types": "./dist/types/*.d.ts",
+            "default": "./dist/cjs/*.js"
+        }
+    },
+    "peerDependencies": {
+        "@eslint/core": "*",
+        "eslint": "*"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.39.2",
+        "@types/node": "^25.0.3",
+        "eslint": "^9.39.2",
+        "eslint-plugin-eslint-plugin": "^7.3.0",
+        "eslint-plugin-import": "^2.32.0",
+        "globals": "^17.0.0",
+        "jiti": "^2.6.1",
+        "typescript-eslint": "^8.52.0"
+    }
+}

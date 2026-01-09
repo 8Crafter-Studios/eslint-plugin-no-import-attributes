@@ -1,0 +1,13 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "preserve",
+        "moduleResolution": "bundler",
+        "rootDir": "./src",
+        "outDir": "./dist",
+        "sourceMap": false,
+        "tsBuildInfoFile": "tsbuildinfo/format-specific.tsbuildinfo"
+    },
+    "include": ["./src/cjs/**/*.js", "./src/esm/**/*.js"]
+}

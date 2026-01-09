@@ -1,0 +1,13 @@
+{
+    "extends": "./tsconfig.json",
+    "compilerOptions": {
+        "module": "commonjs",
+        "moduleResolution": "node10",
+        "declaration": true,
+        "verbatimModuleSyntax": false,
+        "outDir": "./dist/cjs",
+        "tsBuildInfoFile": "tsbuildinfo/cjs.tsbuildinfo",
+        "skipLibCheck": true
+    },
+    "include": ["./src/plugin/**/*.ts"]
+}
